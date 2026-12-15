@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.brigantz.twa",
+        "sha256_cert_fingerprints": ["1D:CE:A9:46:9D:6D:21:D3:3D:53:F6:81:01:13:E0:0C:0C:7D:CC:BC:A2:17:87:BB:C1:31:A2:62:C9:43:CA:9B"]
+      }
+    }]
